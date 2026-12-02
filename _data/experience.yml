@@ -70,16 +70,16 @@
       sub:
         - "(Early 2026) Designed the team's first mid-training stage, introduced it into model production, and established it as a process continuously applied in production."
         - "Pathfinding of HyperCLOVA X modeling (Technical Report: [2024](#pub:hcx_tr), [2025](#pub:hcx_think), [2026](#pub:hcx_8b_omni))"
-    - text: "**Korean Expert Development** — In charge of improving the Korean-language capabilities of HyperCLOVA X."
+    - text: "**Korean LLM** — Improving the Korean-language capabilities of HyperCLOVA X."
       papers: [crosslingual_collapse, codeswitch_rlvr, knowledge_weighted_ft, hallucination_future_context]
-    - text: "**AudioLLM Mission** — Project Manager for the development of duplex and interaction models."
+    - text: "**AudioLLM** — Project Manager for the development of duplex and interaction models."
       papers: [omniacbench, parapairaudiobench, sommelier]
   earlier:
     - text: "(2025) Omni-foundation models and multilinguality of large-scale Transformers"
       papers: [hcx_8b_omni]
       sub:
         - "Served as Mission Lead for Omni-Pathfinding."
-    - text: "(2021–2023) Model compression & quantization"
+    - text: "(2021–2023) Model compression — Low-bit quantization for memory-efficient LLMs"
       papers: [lrq, rethinking_channel, peqa, flexround]
   promotions:
     - year: "2025"
