@@ -193,6 +193,15 @@ coauthor:
       - label: "arXiv"
         url: "https://arxiv.org/abs/2604.05779"
 
+  - id: omni_nsp
+    title: "Can Omni-models Imagine the Future? A Diagnostic Benchmark for Multimodal World Modeling"
+    url: "https://aclanthology.org/2026.findings-emnlp.2199/"
+    authors: "Junyeob Kim, Jihwan Kim, Minha Jhang, Sungwook Jeon, Hwiyeol Jo, Jeonghoon Kim, Sang-goo Lee, Joosung Lee"
+    venue: "Findings of EMNLP 2026"
+    links:
+      - label: "Paper"
+        url: "https://aclanthology.org/2026.findings-emnlp.2199/"
+
   - id: parapairaudiobench
     title: "ParaPairAudioBench: Paralinguistic Pairwise Audio Benchmark for LALM-as-a-Judge"
     url: "https://www.isca-archive.org/interspeech_2026/jeon26d_interspeech.html"
@@ -300,3 +309,12 @@ coauthor:
         url: "https://aclanthology.org/2022.findings-emnlp.240/"
       - label: "arXiv"
         url: "https://arxiv.org/abs/2210.03858"
+
+  - id: binarized_segmentation
+    title: "Binarized Encoder-Decoder Network and Binarized Deconvolution Engine for Semantic Segmentation"
+    url: "https://ieeexplore.ieee.org/document/9311614"
+    authors: "Hyunwoo Kim, Jeonghoon Kim, Jungwook Choi, Jungkeol Lee, Yong Ho Song"
+    venue: "IEEE Access 2021"
+    links:
+      - label: "Paper"
+        url: "https://ieeexplore.ieee.org/document/9311614"
