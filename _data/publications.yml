@@ -166,11 +166,13 @@ coauthor:
 
   - id: codeswitch_rlvr
     title: "From Unverifiable Domain Text to Cross-Lingual RLVR via Code-Switched Task Synthesis"
-    url: "https://arxiv.org/abs/2610.25399"
+    url: "https://aclanthology.org/2026.emnlp-main.1375/"
     authors: "Cheonbok Park*, Jihwan Kim*, Shinyoung Joo, Joosung Lee, Hwiyeol Jo, Jeonghoon Kim, Jaegul Choo"
     venue: "EMNLP 2026"
     corresponding: true
     links:
+      - label: "Paper"
+        url: "https://aclanthology.org/2026.emnlp-main.1375/"
       - label: "arXiv"
         url: "https://arxiv.org/abs/2610.25399"
 
@@ -309,12 +311,3 @@ coauthor:
         url: "https://aclanthology.org/2022.findings-emnlp.240/"
       - label: "arXiv"
         url: "https://arxiv.org/abs/2210.03858"
-
-  - id: binarized_segmentation
-    title: "Binarized Encoder-Decoder Network and Binarized Deconvolution Engine for Semantic Segmentation"
-    url: "https://ieeexplore.ieee.org/document/9311614"
-    authors: "Hyunwoo Kim, Jeonghoon Kim, Jungwook Choi, Jungkeol Lee, Yong Ho Song"
-    venue: "IEEE Access 2021"
-    links:
-      - label: "Paper"
-        url: "https://ieeexplore.ieee.org/document/9311614"
